@@ -92,7 +92,12 @@ int numerZdj = 0;
 
                     @Override
                     public void onTextChanged(CharSequence charSequence, int i, int i1, int i2) {
-
+                        if(!charSequence.toString().isEmpty()){
+                            numerZdj = Integer.parseInt(charSequence.toString());
+                            if(numerZdj>=1 && numerZdj <= 4){
+                                imageView.setImageResource(tabZdj[numerZdj-1]);
+                            }
+                        }
                     }
 
                     @Override
