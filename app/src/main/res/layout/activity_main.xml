@@ -49,19 +49,27 @@
             android:text="next" />
     </LinearLayout>
 
-    <TextView
-        android:id="@+id/textView2"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:textColor="@color/black"
-        android:text="Ktory obraz wyświetlić?" />
+        android:orientation="horizontal">
 
-    <EditText
-        android:id="@+id/editTextNumber"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:ems="10"
-        android:inputType="number" /> //typ klawiatur np. gmail to sie malpa pojawi jak w safri
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ktory obraz wyświetlić?"
+            android:textColor="@color/black" />
+
+        <EditText
+            android:id="@+id/editTextNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="number" />  <!--typ klawiatur np. gmail to sie malpa pojawi jak w safri
+-->
+    </LinearLayout>
+
 
     <Switch
         android:id="@+id/switch2"
